@@ -1,0 +1,184 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+
+.navbar {
+    height: 65px;
+
+    background-color: #606d60;
+
+    display: flex;
+    align-items: center;
+
+    justify-content: space-between;
+
+    padding: 0 7%;
+}
+
+
+
+
+.logo {
+    color: white;
+
+    font-size: 25px;
+
+    font-weight: bold;
+}
+
+
+
+
+nav {
+    display: flex;
+
+    gap: 38px;
+}
+
+
+
+
+nav a {
+    color: white;
+
+    text-decoration: none;
+
+    font-size: 17px;
+
+    font-weight: bold;
+}
+
+
+
+
+nav a:hover {
+    color: #d0dbc8;
+}
+
+
+
+.hero {
+    min-height: calc(100vh - 65px);
+
+    display: flex;
+}
+
+
+
+
+.hero-left {
+    width: 65%;
+
+    background-color: #c3d2b9;
+
+    padding-left: 7%;
+
+    padding-top: 90px;
+
+    padding-right: 8%;
+}
+
+
+/* Main Heading */
+
+.hero-left h1 {
+    color: #59685a;
+
+    font-size: 70px;
+
+    line-height: 1.05;
+
+    font-weight: 800;
+
+    margin-bottom: 50px;
+}
+
+
+/* Paragraph */
+
+.hero-left p {
+    color: #111;
+
+    font-size: 16px;
+
+    line-height: 1.95;
+
+    font-weight: 600;
+
+    max-width: 720px;
+
+    margin-bottom: 30px;
+}
+
+
+/* Purchase Button */
+
+.hero-left button {
+    background-color: #606d60;
+
+    color: white;
+
+    border: none;
+
+    padding: 17px 23px;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+
+.hero-left button:hover {
+    background-color: #465246;
+}
+
+
+.hero-right {
+    width: 35%;
+
+    background-color: #606d60;
+
+    position: relative;
+
+    overflow: hidden;
+}
+
+
+.coffee-bag {
+    position: absolute;
+
+    width: 230px;
+
+    left: -115px;
+
+    top: 195px;
+
+    z-index: 2;
+}
+
+
+
+
+.coffee-beans {
+    position: absolute;
+
+    width: 390px;
+
+    right: -25px;
+
+    top: 45px;
+
+    z-index: 1;
+}
+
